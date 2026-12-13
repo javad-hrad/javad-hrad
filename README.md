@@ -74,6 +74,8 @@ Issued by Skills Development Agency (АНО «Лига развития навы
 - International Session on Skills Development in CyberSecurity — ID `C_SDIS_HT 190697` (Jun 2026)
 - Certificate of National Achievement — 1st Place, National Stage of BRICS Hi-Tech Future Skills 2025, issued by Technical and Vocational University (National University of Skills) — Ref `25/100/21698/41` (Jun 2026)
 
+- Publications Course Certificate (4 hours), National University of Skills, Fars Province — ID `0855/6102161` (1404/09/10)
+
 ---
 
 <div dir="rtl">
