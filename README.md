@@ -44,6 +44,18 @@ I am an electronics engineer based in Iran, working across the full journey of a
 - Founder & Electronics Engineer at **ElectrooVibe**
 - Building my project portfolio — full project documentation coming soon on the [website](https://hamidi13990.github.io/ElectrooVibe.github.io/)
 
+## Featured Projects
+
+- **[ElectrooVibe Pothos Smart](https://github.com/hamidi13990/electroovibe-pothos-smart)** — Smart mini greenhouse on the ESP32-C3 Super Mini with MicroPython: automatic watering, Persian web UI served by the board, safety lockout, daily cap and a 24-hour moisture chart.
+
+## Achievements
+
+- First Place (National) & National Laureate — BRICS Hi-Tech Future Skills 2025, UAV Assembly & Electronics Engineering, Tehran
+- Second Place (International) & Diploma of Honour — BRICS Hi-Tech Future Skills 2026, UAS Assembly & Electronics Engineering
+- First Place (International) — BRICS Hi-Tech Future Skills 2026, Aerial Robotics, Russia
+- Second Place — National Problem-Oriented Rahi Sho Festival
+- Third Place — Technology Olympiad, UAV Simulation, Yazd
+
 ---
 
 <div dir="rtl">
@@ -58,6 +70,10 @@ I am an electronics engineer based in Iran, working across the full journey of a
 - **سیستم‌های نهفته** — AVR، STM32، ESP32 با فریم‌ور C/C++ و RTOS
 - **IoT و هوشمندسازی** — MQTT، نودهای سنسوری و داشبورد وب
 - **برق صنعتی و کنترل** — تابلوی فرمان، کنتاکتور و درایو موتور، مبانی PLC
+
+### پروژه‌های منتخب
+
+- **[گلخانه هوشمند پتوس ElectrooVibe](https://github.com/hamidi13990/electroovibe-pothos-smart)** — گلخانهٔ کوچک هوشمند روی ESP32-C3 با MicroPython؛ آبیاری خودکار، سایت فارسی روی خود برد، قفل ایمنی، سقف روزانه و نمودار رطوبت ۲۴ ساعته.
 
 مستندات کامل پروژه‌ها به‌زودی در [وب‌سایت من](https://hamidi13990.github.io/ElectrooVibe.github.io/) منتشر می‌شود.
 
