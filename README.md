@@ -1,4 +1,4 @@
-<h1 align="center">Javad Hamidi Rad</h1>
+<h1 align="center">J.HRad</h1>
 
 <p align="center">
   <b>Electronics Engineer</b> · Founder of <b>ElectrooVibe</b><br>
