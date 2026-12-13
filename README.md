@@ -56,6 +56,18 @@ I am an electronics engineer based in Iran, working across the full journey of a
 - Second Place — National Problem-Oriented Rahi Sho Festival
 - Third Place — Technology Olympiad, UAV Simulation, Yazd
 
+## Certificates
+
+- Hi-Tech 2025 International Competition — participation certificate
+- International session: UAS skills development
+- International session: industrial robotics & automation
+- International session: mechanical CAD design
+- International session: cybersecurity
+- International session: electrical installations
+- CAMPS Certificate — engineering design, manufacturing & UAS assembly
+- Hi-Tech 2026 International Championship Skills Passport — Aerial Robotics
+- Hi-Tech 2026 Skills Passport — UAS Assembly & Electronics Engineering
+
 ---
 
 <div dir="rtl">
