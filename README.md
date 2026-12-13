@@ -48,7 +48,7 @@ I am an electronics engineer based in Iran, working across the full journey of a
 
 - **[ElectrooVibe Pothos Smart](https://github.com/javad-hrad/electroovibe-pothos-smart)** — Smart mini greenhouse on the ESP32-C3 Super Mini with MicroPython: automatic watering, Persian web UI served by the board, safety lockout, daily cap and a 24-hour moisture chart.
 
-- **MODIRA** — Offline-first Persian life-management Android app: Jalali calendar, daily planning, tasks, projects, habits, notes, reminders and encrypted backup via its official Telegram bot.
+- **[MODIRA](https://github.com/javad-hrad/electroovibe-modira)** — Persian life-management and personal planning software, currently in development (v2.7). Features: task and project management, daily and weekly planning, Jalali calendar, study-session management, notes and goals, reminders and notifications, smart rescheduling, and an AI assistant. Technology: B4A, B4X, SQLite, with an extensible architecture for Android and iOS; offline-first with encrypted backup via its official Telegram bot.
 
 - **[MAVE V01 Flight Controller](https://github.com/danyal19tew/MAVE_V01-Flight-control-)** — Custom-designed flight controller for UAV applications. This work belongs to its author, [texaa (@danyal19tew)](https://github.com/danyal19tew); I currently follow it as a reference and plan to customize my own version later.
 
