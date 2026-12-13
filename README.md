@@ -1,13 +1,13 @@
 <h1 align="center">J.HRad</h1>
 
 <p align="center">
-  <b>Electronics Engineer</b> · Founder of <b>ElectrooVibe</b><br>
-  PCB Design · Embedded Systems · IoT · Industrial Power
+  <b>Electronics Engineering Undergraduate</b> · Founder of <b>ElectrooVibe</b><br>
+  Embedded Systems & Robotics · UAV Development · Biomedical & Neural Engineering Research
 </p>
 
 <p align="center">
-  <a href="https://hamidi13990.github.io/ElectrooVibe.github.io/"><img src="https://img.shields.io/badge/Website-ElectrooVibe-22d3ee?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://hamidi13990.github.io/ElectrooVibe.github.io/links.html"><img src="https://img.shields.io/badge/All_Links-Hub-22d3ee?style=flat-square" alt="Links Hub"></a>
+  <a href="https://javad-hrad.github.io/ElectrooVibe.github.io/"><img src="https://img.shields.io/badge/Website-ElectrooVibe-22d3ee?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://javad-hrad.github.io/ElectrooVibe.github.io/links.html"><img src="https://img.shields.io/badge/All_Links-Hub-22d3ee?style=flat-square" alt="Links Hub"></a>
   <a href="https://www.linkedin.com/in/j-hrad-1109152a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:javad.hamidi13990@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -42,11 +42,11 @@ I am an electronics engineer based in Iran, working across the full journey of a
 ## Current Work
 
 - Founder & Electronics Engineer at **ElectrooVibe**
-- Building my project portfolio — full project documentation coming soon on the [website](https://hamidi13990.github.io/ElectrooVibe.github.io/)
+- Building my project portfolio — full project documentation coming soon on the [website](https://javad-hrad.github.io/ElectrooVibe.github.io/)
 
 ## Featured Projects
 
-- **[ElectrooVibe Pothos Smart](https://github.com/hamidi13990/electroovibe-pothos-smart)** — Smart mini greenhouse on the ESP32-C3 Super Mini with MicroPython: automatic watering, Persian web UI served by the board, safety lockout, daily cap and a 24-hour moisture chart.
+- **[ElectrooVibe Pothos Smart](https://github.com/javad-hrad/electroovibe-pothos-smart)** — Smart mini greenhouse on the ESP32-C3 Super Mini with MicroPython: automatic watering, Persian web UI served by the board, safety lockout, daily cap and a 24-hour moisture chart.
 
 ## Achievements
 
@@ -93,11 +93,11 @@ Issued by Skills Development Agency (АНО «Лига развития навы
 
 ### پروژه‌های منتخب
 
-- **[گلخانه هوشمند پتوس ElectrooVibe](https://github.com/hamidi13990/electroovibe-pothos-smart)** — گلخانهٔ کوچک هوشمند روی ESP32-C3 با MicroPython؛ آبیاری خودکار، سایت فارسی روی خود برد، قفل ایمنی، سقف روزانه و نمودار رطوبت ۲۴ ساعته.
+- **[گلخانه هوشمند پتوس ElectrooVibe](https://github.com/javad-hrad/electroovibe-pothos-smart)** — گلخانهٔ کوچک هوشمند روی ESP32-C3 با MicroPython؛ آبیاری خودکار، سایت فارسی روی خود برد، قفل ایمنی، سقف روزانه و نمودار رطوبت ۲۴ ساعته.
 
-مستندات کامل پروژه‌ها به‌زودی در [وب‌سایت من](https://hamidi13990.github.io/ElectrooVibe.github.io/) منتشر می‌شود.
+مستندات کامل پروژه‌ها به‌زودی در [وب‌سایت من](https://javad-hrad.github.io/ElectrooVibe.github.io/) منتشر می‌شود.
 
-همه راه‌های ارتباطی من در یک صفحه: [لینک‌هاب ElectrooVibe](https://hamidi13990.github.io/ElectrooVibe.github.io/links.html)
+همه راه‌های ارتباطی من در یک صفحه: [لینک‌هاب ElectrooVibe](https://javad-hrad.github.io/ElectrooVibe.github.io/links.html)
 
 </div>
 
@@ -105,4 +105,4 @@ Issued by Skills Development Agency (АНО «Лига развития навы
 
 ## Connect with Me
 
-**[Links Hub](https://hamidi13990.github.io/ElectrooVibe.github.io/links.html)** — all my links in one page · [Website](https://hamidi13990.github.io/ElectrooVibe.github.io/) · [LinkedIn](https://www.linkedin.com/in/j-hrad-1109152a1/) · [Email](mailto:javad.hamidi13990@gmail.com)
+**[Links Hub](https://javad-hrad.github.io/ElectrooVibe.github.io/links.html)** — all my links in one page · [Website](https://javad-hrad.github.io/ElectrooVibe.github.io/) · [LinkedIn](https://www.linkedin.com/in/j-hrad-1109152a1/) · [Email](mailto:javad.hamidi13990@gmail.com)
