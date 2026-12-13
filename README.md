@@ -50,6 +50,8 @@ I am an electronics engineer based in Iran, working across the full journey of a
 
 - **MODIRA** — Offline-first Persian life-management Android app: Jalali calendar, daily planning, tasks, projects, habits, notes, reminders and encrypted backup via its official Telegram bot.
 
+- **[MAVE V01 Flight Controller](https://github.com/danyal19tew/MAVE_V01-Flight-control-)** — Custom-designed flight controller for UAV applications. This work belongs to its author, [texaa (@danyal19tew)](https://github.com/danyal19tew); I currently follow it as a reference and plan to customize my own version later.
+
 ## Achievements
 
 - First Place (National) & National Laureate — BRICS Hi-Tech Future Skills 2025, UAV Assembly & Electronics Engineering, Tehran
