@@ -58,15 +58,21 @@ I am an electronics engineer based in Iran, working across the full journey of a
 
 ## Certificates
 
-- Hi-Tech 2025 International Competition — participation certificate
-- International session: UAS skills development
-- International session: industrial robotics & automation
-- International session: mechanical CAD design
-- International session: cybersecurity
-- International session: electrical installations
-- CAMPS Certificate — engineering design, manufacturing & UAS assembly
-- Hi-Tech 2026 International Championship Skills Passport — Aerial Robotics
-- Hi-Tech 2026 Skills Passport — UAS Assembly & Electronics Engineering
+Issued by Skills Development Agency (АНО «Лига развития навыков») unless noted:
+
+- Honorary Diploma — 1st Place, Aerial Robotics, BRICS Hi-Tech Future Skills 2026 (Nov 2026; no credential number printed)
+- Skills Passport — Aerial Robotics, BRICS Hi-Tech Future Skills 2026 — ID `CH_2026-1872`
+- Competitor Certificate — Aerial Robotics Final, BRICS Hi-Tech Future Skills 2026 — ID `CH-2026-27111924`
+- Honorary Diploma — 2nd Place, International Distributed Ranking, BRICS Hi-Tech Future Skills 2025 — ID `CH-2025-20113359`
+- Skills Passport — Drone Assembling & Electronic Engineering, BRICS Hi-Tech Future Skills 2025 — ID `CH_2025-3633`
+- Competitor Certificate — UAS Assembling & Electronic Engineering, BRICS Hi-Tech Future Skills 2025 — ID `CH-2025-20112308`
+- Master Class & Final Certificate, Yekaterinburg — UAS Assembling & Electronic Engineering, Hi-Tech Future Skills 2026 — ID `SC-090926-2511205`
+- International Session on Skills Development in Unmanned Aerial Systems (UAS) — ID `C_SDIS_HT 1006398` (May 2026)
+- International Session on Skills Development in Electrical Installations — ID `C_SDIS_HT 2406135` (Jun 2026)
+- International Session on Skills Development in Automation of Technological Processes — ID `C_SDIS_HT 160660` (Jun 2026)
+- International Session on Skills Development in Mechanical Design (CAD) — ID `C_SDIS_HT 180679` (Jun 2026)
+- International Session on Skills Development in CyberSecurity — ID `C_SDIS_HT 190697` (Jun 2026)
+- Certificate of National Achievement — 1st Place, National Stage of BRICS Hi-Tech Future Skills 2025, issued by Technical and Vocational University (National University of Skills) — Ref `25/100/21698/41` (Jun 2026)
 
 ---
 
