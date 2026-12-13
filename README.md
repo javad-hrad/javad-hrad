@@ -48,6 +48,8 @@ I am an electronics engineer based in Iran, working across the full journey of a
 
 - **[ElectrooVibe Pothos Smart](https://github.com/javad-hrad/electroovibe-pothos-smart)** — Smart mini greenhouse on the ESP32-C3 Super Mini with MicroPython: automatic watering, Persian web UI served by the board, safety lockout, daily cap and a 24-hour moisture chart.
 
+- **MODIRA** — Offline-first Persian life-management Android app: Jalali calendar, daily planning, tasks, projects, habits, notes, reminders and encrypted backup via its official Telegram bot.
+
 ## Achievements
 
 - First Place (National) & National Laureate — BRICS Hi-Tech Future Skills 2025, UAV Assembly & Electronics Engineering, Tehran
